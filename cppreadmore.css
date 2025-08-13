@@ -1,0 +1,191 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+}
+.properties ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 50px 500px;
+    list-style: none;
+    margin: 0;
+    margin-left: 20px;
+}
+.properties ul li a {
+    color: rgb(17, 15, 15);
+    font-weight: 600;
+    text-decoration: none;
+    background-color: rgb(17, 15, 15);
+    padding: 8px 15px;
+    transition: background-color 0.3s ease;
+
+    color: white;
+    border-radius: 5px;
+}
+ ul li a:hover {
+    background-color: #36b5c6;
+    border-radius: 5px;
+}
+/* Header (Navbar) */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #333;
+    color:#36b5c6 ;
+}
+
+.logo h1 {
+    font-size: 24px;
+    border: 1px solid #36b5c6;
+    border-radius: 5px;
+}
+
+.logo h1:hover{
+    background-color:white;
+    border-radius: 5px;
+    padding:1px;
+    transition: white 0.3s ease;
+   
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #36b5c6;
+    border-radius: 5px;
+}
+
+/* Flowchart Section */
+#roadmap {
+    text-align: center;
+    padding: 50px 20px;
+    font-size: 30px;
+}
+
+.flowchart-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.flowchart-container img {
+    border: 1px solid black;
+    border-radius: 5px;
+    
+}
+#flowchart {
+    width: 80%;
+    max-width: 600px;
+    transition: transform 0.5s;
+}
+
+#flowchart:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px #36b5c6;
+}
+
+/* Tutorial Section */
+#tutorial {
+    padding: 50px 20px;
+    background-color: rgb(11, 10, 10);
+    border-radius: 10px;
+    border: 1px solid black;
+    margin: 30px auto;
+    width: 80%;
+    color: white;
+}
+
+.tutorial-container {
+    text-align: left;
+    line-height: 1.7;
+    font-size: 1.1em;
+    color: white;
+    border: 1px solid white;
+    background-color: #3b3b44;
+    padding: 20px;
+    border-radius: 10px;
+    animation: slideIn 1.5s ease-out;
+}
+
+/* Resources Section */
+#resources h2 {
+    padding: 50px 20px;
+    text-align: center;
+    font-size: 50px;
+}
+
+.resources-container ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 50px 200px;
+    list-style: none;
+    margin: 0;
+    margin-left: 20px;
+}
+
+.resources-container ul li {
+    list-style-type: none;
+    margin-bottom: 15px;
+}
+
+.resources-container ul li a {
+    color: rgb(17, 15, 15);
+    font-weight: 600;
+    text-decoration: none;
+    background-color: rgb(17, 15, 15);
+    padding: 8px 15px;
+    transition: background-color 0.3s ease;
+
+    color: white;
+    border-radius: 5px;
+}
+
+.resources-container ul li a:hover {
+    background-color: #36b5c6;
+    border-radius: 5px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}

@@ -1,0 +1,184 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #171515;
+}
+
+/* Header (Navbar) */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #333;
+    color:#36b5c6 ;
+}
+
+.logo h1 {
+    font-size: 24px;
+    border: 1px solid #36b5c6;
+    border-radius: 5px;
+}
+
+.logo h1:hover{
+    background-color:white;
+    border-radius: 5px;
+    padding:1px;
+    transition: white 0.3s ease;
+   
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    
+    width: 500px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #171515;
+    border-radius: 4px;
+    transition: border-color 0.3s; /* Animation for border */
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #4CAF50; /* Change border color on focus */
+    outline: none; /* Remove default outline */
+}
+
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #36b5c6;
+    border-radius: 5px;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: white;
+    padding: 40px;
+    text-align: center;
+    
+}
+
+.contact-section h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 50px;
+}
+h2 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px; 
+    animation: fadeIn 1s; 
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+form {
+    margin: 20px 0;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #171515;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+}
+button a{
+    color: white;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* Contact Info */
+.contact-info {
+    margin: 20px 0;
+}
+
+.contact-info p {
+    margin: 10px 0;
+}
+
+/* Map */
+.map {
+    margin: 20px 0;
+}
+
+/* Social Media Links */
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    margin: 0 10px;
+    color: #333;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    color: #ff6600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    input, textarea {
+        width: 100%;
+    }
+
+    .map {
+        width: 100%;
+    }
+}
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}

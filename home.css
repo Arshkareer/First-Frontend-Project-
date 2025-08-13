@@ -1,0 +1,192 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+}
+
+/* Header (Navbar) */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #333;
+    color:#36b5c6 ;
+}
+
+.logo h1 {
+    font-size: 24px;
+    border: 1px solid #36b5c6;
+    border-radius: 5px;
+}
+
+.logo h1:hover{
+    background-color:white;
+    border-radius: 5px;
+    padding:1px;
+    transition: white 0.3s ease;
+   
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #36b5c6;
+    border-radius: 5px;
+}
+
+/* Content Section */
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    background-color: #fff;
+}
+
+.image-container {
+    flex: 1;
+    animation: slideRight 1s forwards
+}
+.image-container img{
+border-radius: 20px;
+}
+
+.animated-image {
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.5s ease-out;
+}
+
+.animated-image:hover {
+    transform: scale(0.75);
+    box-shadow: 0px 10px 10px #36b5c6;
+}
+
+.skills {
+    flex: 1;
+    padding-left: 50px;
+    animation: slideRight 1s forwards;
+}
+
+.skills h2 {
+    font-size: 32px;
+    color: #333;
+    transition: transform 0.5s ease-out;
+    
+}
+.skills h2:hover{
+    transition: transform 0.15s ease-out;
+}
+
+.skills p {
+    font-size: 18px;
+    color: #666;
+}
+
+
+/* Animation for Skills Text */
+@keyframes slideRight {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Skill Enhancement Section */
+.skills-enhancement {
+    text-align: center;
+    padding: 50px;
+    background-color: #f0f0f0;
+}
+
+.skills-enhancement h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.slider {
+    display: flex;
+    overflow: hidden;
+}
+
+/*.slider img {
+    max-width: 25%;
+        border-radius: 25%;
+    gap: 50px;
+        height: auto;
+    transition: transform 0.5s ease-out;
+    padding: 0px 25px;
+    
+}*/.a1{
+    max-width: 25%;
+    border-radius: 25%;
+gap: 50px;
+    height: auto;
+transition: transform 0.5s ease-out;
+padding: 0px 25px;
+
+}
+.a1:hover{
+    transform: scale(0.75);
+    box-shadow: 0px 10px 20px #36b5c6;
+}
+.a2{
+    max-width: 25%;
+    border-radius: 25%;
+gap: 50px;
+    height: auto;
+transition: transform 0.5s ease-out;
+padding: 0px 25px;
+
+
+}
+.a2:hover{
+    transform: scale(0.75);
+    box-shadow: 0px 10px 20px #36b5c6;
+}
+.a3{
+    max-width: 25%;
+    border-radius: 25%;
+gap: 50px;
+    height: auto;
+transition: transform 0.5s ease-out;
+padding: 0px 50px;
+
+}
+.a3:hover{
+    transform: scale(0.75);
+    box-shadow: 0px 10px 10px #36b5c6;
+}
+
+/*.slider:hover img { transform: scale(1.5);
+}
+*/
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}

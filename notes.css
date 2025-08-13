@@ -1,0 +1,131 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+}
+
+/* Header (Navbar) */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #333;
+    color:#36b5c6 ;
+}
+
+.logo h1 {
+    font-size: 24px;
+    border: 1px solid #36b5c6;
+    border-radius: 5px;
+}
+
+.logo h1:hover{
+    background-color:white;
+    border-radius: 5px;
+    padding:1px;
+    transition: white 0.3s ease;
+   
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #36b5c6;
+    border-radius: 5px;
+}
+
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.topics-section {
+    width: 25%;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-right: 2px solid #ddd;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.topics-section h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #ff2700;
+}
+
+.topics-section ul {
+    list-style: none;
+}
+
+.topics-section li {
+    margin-bottom: 15px;
+}
+
+.topics-section a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.2em;
+    padding: 10px;
+    display: block;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.topics-section a:hover {
+    background-color: #ff2700;
+    color: #fff;
+    transform: translateX(10px);
+    border-radius: 5px;
+}
+
+.notes-section {
+    flex-grow: 1;
+    padding: 40px;
+    text-align: center;
+    animation: fadeIn 1s ease-out;
+}
+
+.notes-section h2 {
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+#notes-content {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1.1em;
+    color: #555;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

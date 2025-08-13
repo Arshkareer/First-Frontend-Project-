@@ -1,0 +1,25 @@
+create database we;
+use we;
+
+CREATE TABLE STUDENTT111(
+ID INT PRIMARY KEY,
+MARKS INT,
+NAME VARCHAR(50));
+INSERT INTO  STUDENTT111(ID,NAME,MARKS)
+VALUES
+(101,"ANIL",78),
+(102,"BHUMIKA",93),
+(103,"CHETAN",85),
+(104,"DHRUV",96),
+(105,"DONALD",92),
+(106,"CASEY",82);
+SELECT * FROM STUDENTT111;
+select avg(marks) from STUDENTT111;
+SELECT NAME FROM STUDENTT111
+where MARKS >(select avg(marks) from STUDENTT111);
+select NAME from STUDENTT111
+where id % 2=0;
+
+select NAME from STUDENTT111
+ where ID in  (select NAME from STUDENTT111
+where ID % 2=0);

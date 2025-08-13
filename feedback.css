@@ -1,0 +1,156 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #333;
+    color:#36b5c6 ;
+}
+
+.logo h1 {
+    font-size: 24px;
+    border: 1px solid #36b5c6;
+    border-radius: 5px;
+}
+
+.logo h1:hover{
+    background-color:white;
+    border-radius: 5px;
+    padding:1px;
+    transition: white 0.3s ease;
+   
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #36b5c6;
+    border-radius: 5px;
+}
+
+.container {
+    max-width: 600px; /* Adjusted for larger screens */
+    width: 90%; /* Make it responsive */
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    
+    transition: box-shadow 0.3s ease; /* Animation for shadow */
+}
+
+.container:hover {
+    box-shadow: 0 0 35px #36b5c6 ;
+
+}
+
+h2 {
+    font-size: 30px;
+    text-decoration: underline;
+    text-align: center;
+    margin-bottom: 20px; 
+    animation: fadeIn 1s; 
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    
+    width: 500px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #171515;
+    border-radius: 4px;
+    transition: border-color 0.3s; /* Animation for border */
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #4CAF50; /* Change border color on focus */
+    outline: none; /* Remove default outline */
+}
+
+input[type="range"] {
+    width: 100%;
+    margin-top: 10px;
+    color: #333;;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    text-decoration: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s; /* Animation for button */
+}
+button a {
+    color: white;
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: translateY(-2px); /* Slight lift on hover */
+}
+
+#responseMessage {
+    margin-top: 20px;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.5s ease; /* Animation for opacity */
+}
+
+/* Animation for response message */
+.show {
+    opacity: 1;
+}
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}

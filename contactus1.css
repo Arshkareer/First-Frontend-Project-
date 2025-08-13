@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f7ff; /* Light shade background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center; /* Center text in the container */
+}
+
+.feedback-message {
+    background-color: #4CAF50; /* Green background for message */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px; /* Space between message and link */
+}
+
+.feedback-message h1 {
+    color: white;
+    font-size: 24px;
+}
+
+.response-link {
+    display: inline-block;
+    color: white;
+    background-color: #FF5722; /* Orange background for link */
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    font-size: 18px; /* Increase font size for better visibility */
+}
+
+.response-link:hover {
+    background-color: #E64A19; /* Darker shade on hover */
+}
